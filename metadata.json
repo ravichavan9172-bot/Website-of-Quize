@@ -1,0 +1,6 @@
+{
+  "name": "CyberExam Portal",
+  "description": "Biometric-themed Admin and Exam Portal login gateway with a live animated cyber background, exam builder, and timed assessment workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
